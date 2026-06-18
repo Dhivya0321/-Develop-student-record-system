@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Record System</title>
+
+<style>
+body{
+    font-family: Arial;
+    padding:20px;
+}
+
+input{
+    padding:10px;
+    margin:5px;
+}
+
+button{
+    padding:10px;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Student Record Management System</h2>
+
+<input type="text" id="name" placeholder="Student Name">
+
+<input type="text" id="rollNo" placeholder="Roll Number">
+
+<input type="text" id="department" placeholder="Department">
+
+<button onclick="addStudent()">
+Add Student
+</button>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Roll No</th>
+<th>Department</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
